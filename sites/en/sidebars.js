@@ -4220,6 +4220,7 @@ const sidebars = {
                 'Edge/NVIDIA_Jetson/Application/Physical_AI/Control_reBot_Arm_by_NemoClaw_on_Jetson_Thor',
                 'Edge/NVIDIA_Jetson/Application/Physical_AI/Voice_Control_reBot_Arm_B601_by_Nvidia_Jetson_Thor',
                 'Edge/NVIDIA_Jetson/Application/Physical_AI/reBot_Arm_B601_DM_GraspNet_Visual_Grasping',
+                'Edge/NVIDIA_Jetson/Application/Physical_AI/reBot_Arm_B601_DM_Voice_Grasping_reSpeaker_Gemini2',
               ]
             },
             // Managed Services
